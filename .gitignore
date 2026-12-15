@@ -1,0 +1,9 @@
+node_modules/
+.env
+.DS_Store
+dist/
+*.db
+*.db-shm
+*.db-wal
+backend/uploads/products/*
+!backend/uploads/products/.gitkeep
