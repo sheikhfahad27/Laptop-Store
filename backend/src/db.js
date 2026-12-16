@@ -3,7 +3,7 @@ const path = require('path');
 const fs = require('fs');
 require('dotenv').config();
 const file = process.env.DB_FILE || './SimpleShop.db';
-const dbPath = path.resolve(__dirname, '..', file);
+const dbPath = path.resolve(__dirname, '..', 'SimpleShop.db');
 fs.mkdirSync(path.dirname(dbPath), { recursive: true });
 const db = new Database(dbPath);
 db.pragma('foreign_keys = ON');
