@@ -1,6 +1,7 @@
 import React,{createContext,useContext,useEffect,useMemo,useState} from 'react';
 import {Routes,Route,Link,Outlet,useNavigate,useLocation,useParams} from 'react-router-dom';
 import {api,money,imagePath} from './api';
+import Chatbot from './components/Chatbot';
 
 const Store=createContext(null);
 const useStore=()=>useContext(Store);
@@ -72,9 +73,12 @@ function App(){
    </Routes>
   </main>
   <Footer/>
-  {toast&&<div className="toast-message">
+    {toast&&<div className="toast-message">
    <i className="bi bi-check-circle-fill me-2"/>{toast}
   </div>}
+
+  <Chatbot />
+
  </Store.Provider>;
 }
 
